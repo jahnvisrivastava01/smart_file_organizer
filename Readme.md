@@ -14,7 +14,6 @@ It helps clean up messy directories (like Downloads) automatically with just one
 * 🧠 Detects file types based on extensions
 * 🔄 Moves files into appropriate categories
 * ⚠️ Handles duplicate file names intelligently
-* 📊 Displays summary of files moved
 * 🖥️ User input for selecting folder path
 
 ---
